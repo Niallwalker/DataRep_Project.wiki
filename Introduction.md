@@ -46,9 +46,23 @@ if running correctly the app will be running on http://localhost:3000/
 ***
 
 ## 5. Build App
-3. If app is fully functioning, 
+3. If the app is fully functioning, create a build directory by typing in
 
-`npm start`
+`npm run build`
 
-if running correctly the app will be running on http://localhost:3000/
+***
+
+## 6. Start up the server
+3. Next go into visual studio code and open the terminal. Firstly, change the directory by typing in
+
+`cd BackEnd`
+
+After that type in 
+
+`node server.js`
+
+This will boot up the app on 
+
+http://localhost:4000/
+
 ***
