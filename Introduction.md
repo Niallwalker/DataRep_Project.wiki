@@ -1,4 +1,6 @@
-# # Welcome to the DataRep_Project wiki!
-### Here I will talk about my Data Representation and Querying Application.
-### What it's about and what it does
-### And see what features it contains
+# This react app is about the Formula 1 world championship.
+
+## Here people can learn about the sport in the stylish home page
+## View the 2021 Driver lineup and the 2021 Teams
+## Create update and delete drivers and or in case one driver is replaced, one is added, update a current driver's or team's statistics or even make your own team and/or driver and let your imagination run free!.
+
