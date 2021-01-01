@@ -38,7 +38,7 @@ Next type in the following line
 ***
 
 ## 4. Run npm 
-3. run the app to check if everything works and 
+ run the app to check if everything works and 
 
 `npm start`
 
@@ -53,7 +53,7 @@ if running correctly the app will be running on http://localhost:3000/
 ***
 
 ## 6. Start up the server
-3. Next go into visual studio code and open the terminal. Firstly, change the directory by typing in
+ Next, go into visual studio code and open the terminal. Firstly, change the directory by typing in
 
 `cd BackEnd`
 
