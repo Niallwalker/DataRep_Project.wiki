@@ -46,7 +46,7 @@ if running correctly the app will be running on http://localhost:3000/
 ***
 
 ## 5. Build App
-3. If the app is fully functioning, create a build directory by typing in
+If the app is fully functioning, create a build directory by typing in
 
 `npm run build`
 
